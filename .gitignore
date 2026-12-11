@@ -1,1 +1,4 @@
 node_modules/
+tools/.venv/
+docs/
+tools/__pycache__/
