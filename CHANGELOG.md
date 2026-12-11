@@ -2,6 +2,10 @@
 
 ## Unveröffentlicht
 
+### Darstellung
+
+- Die **Vorschau beim Verbinden** (zwei sich berührende Wolken) leuchtet jetzt kräftig orange statt gelblich.
+
 ### Ausführliche Hilfe
 
 - **Neue Hilfe mit zwei Reitern** unter „Hilfe“ (oder Taste ?):
