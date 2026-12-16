@@ -2,6 +2,30 @@
 
 ## Unveröffentlicht
 
+### Darstellung
+
+- Die **Vorschau beim Verbinden** (zwei sich berührende Wolken) leuchtet jetzt kräftig orange statt gelblich.
+
+### Darstellung nicht missverständlich
+
+- **Salze sind keine Moleküle:** Die Verbindung zwischen Ionen ist jetzt gestrichelt statt durchgezogen. Die Infokarte nennt die Formel „Verhältnisformel, kein Molekül“ und weist auf das Gitter hin.
+- **Neutrale Rückmeldungen:** Statt „Fertig“ heißt es „Alle einfach besetzten Wolken sind an Bindungen beteiligt“. Die Meldungen beschreiben die Modellstruktur, nicht die Stabilität eines Stoffs.
+- **Durchsichtige Atomkugel** heißt in der Hilfe nicht mehr „äußere Energiestufe“, sondern Orientierungshilfe.
+- **Diskussionskarte „Wollen Edelgase auch binden?“** begründet nicht mehr mit der vollen Außenschale und nennt mit XeF₂ eine Grenze des Modells. Die Karten zu NaCl und Planetenbahnen sind ergänzt.
+- **Hilfe für Lehrende:** neuer Abschnitt „Was die Darstellung nahelegen kann“, genauere Angaben zu Winkeln (Bor, Aluminium, Beryllium) und Datenschutz.
+- Ladungen in der Infokarte sind hochgestellt (Mg²⁺ statt Mg2+).
+
+### Ausführliche Hilfe
+
+- **Neue Hilfe mit zwei Reitern** unter „Hilfe“ (oder Taste ?):
+  - **„Für Lernende“** (Sek I und II): Oberfläche, Atome holen und verbinden, Bewegen und Drehen, Bindungen ändern, Infokarte, Farben und Regeln, Darstellung, Polarität und Lewis-Formel, Beispiele, Aufgaben lösen, Ionen, Hilfe bei Problemen, erweiterte Funktionen für die Oberstufe und Tastenkürzel.
+  - **„Für Lehrende“**: Einsatz im Unterricht, Datenschutz und Speicherung, mitgelieferte Aufgaben und Diskussionskarten, eigene Aufgaben erstellen, Aufgaben verteilen (QR-Code, Link, Code, Datei), wie Lernende Aufgaben öffnen, Ergebnisse und Sicherung, das Modell und seine Grenzen mit Quellen.
+- **22 Screenshots** sind als WebP direkt in der Datei eingebettet und werden erst beim Öffnen der Hilfe geladen. Die App bleibt eine einzige Datei und läuft weiter offline.
+- **Inhaltsverzeichnis** je Teil, die Links springen im Fenster.
+- **„Drucken / PDF“** druckt den gewählten Teil mit allen Bildern oder speichert ihn als PDF.
+- Das neue Skript `tools/hilfe-bilder.js` erzeugt die Bilder neu, wenn sich die Oberfläche ändert.
+- Die alte Kurzhilfe enthielt veraltete Angaben (etwa „unten ein Element antippen“). Sie ist vollständig ersetzt.
+
 ### Modelltreue (Abgleich mit der Rostocker Beschreibung des KWM)
 
 - **Winkel in der Infokarte so, wie das Modell sie baut:** Die Wolken bleiben auch bei Mehrfachbindungen tetraedrisch. Bei Ethen steht deshalb jetzt „H–C–H 109,5°, C–C–H 125,3°“ statt „120°“. Wasser, Methan, CO₂ und Ethin sind unverändert.
