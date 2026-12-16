@@ -1,6 +1,6 @@
 # Änderungen am Kugelwolken-Baukasten
 
-## Unveröffentlicht
+## Version 1.1.0 (16.12.2026)
 
 ### Darstellung
 
