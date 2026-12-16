@@ -6,6 +6,15 @@
 
 - Die **Vorschau beim Verbinden** (zwei sich berührende Wolken) leuchtet jetzt kräftig orange statt gelblich.
 
+### Darstellung nicht missverständlich
+
+- **Salze sind keine Moleküle:** Die Verbindung zwischen Ionen ist jetzt gestrichelt statt durchgezogen. Die Infokarte nennt die Formel „Verhältnisformel, kein Molekül“ und weist auf das Gitter hin.
+- **Neutrale Rückmeldungen:** Statt „Fertig“ heißt es „Alle einfach besetzten Wolken sind an Bindungen beteiligt“. Die Meldungen beschreiben die Modellstruktur, nicht die Stabilität eines Stoffs.
+- **Durchsichtige Atomkugel** heißt in der Hilfe nicht mehr „äußere Energiestufe“, sondern Orientierungshilfe.
+- **Diskussionskarte „Wollen Edelgase auch binden?“** begründet nicht mehr mit der vollen Außenschale und nennt mit XeF₂ eine Grenze des Modells. Die Karten zu NaCl und Planetenbahnen sind ergänzt.
+- **Hilfe für Lehrende:** neuer Abschnitt „Was die Darstellung nahelegen kann“, genauere Angaben zu Winkeln (Bor, Aluminium, Beryllium) und Datenschutz.
+- Ladungen in der Infokarte sind hochgestellt (Mg²⁺ statt Mg2+).
+
 ### Ausführliche Hilfe
 
 - **Neue Hilfe mit zwei Reitern** unter „Hilfe“ (oder Taste ?):

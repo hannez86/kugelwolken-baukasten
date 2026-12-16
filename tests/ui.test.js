@@ -312,6 +312,17 @@ if (out) fs.mkdirSync(out, { recursive: true });
   ok(pb.sheet.r <= pb.tabsLeft && pb.tabsLeft > 300, 'Handy: Reiter rechts neben dem Blatt');
   await shot(phone, 'handy.png');
 
+  // Ionen: Hinweis „kein Molekül“, neutrale Rückmeldung
+  const ion = await page.evaluate(() => {
+    const k = window.__kwm, w = k.world;
+    w.load({ atoms: [], bonds: [], nid: 1, bid: 1 }); k.addExample('mgcl2'); k.ui.selAtom = w.atoms[0].id; k.ui.selBond = null; k.refresh();
+    const salt = document.getElementById('info').textContent;
+    w.load({ atoms: [], bonds: [], nid: 1, bid: 1 }); k.addExample('h2o'); k.ui.selAtom = w.atoms[0].id; k.refresh();
+    return { salt, water: document.getElementById('info').textContent };
+  });
+  ok(/Verhältnisformel, kein Molekül/.test(ion.salt), 'Infokarte: Salz ist kein Molekül');
+  ok(!/kein Molekül/.test(ion.water) && !/Fertig/.test(ion.water) && /an Bindungen beteiligt/.test(ion.water), 'Infokarte: neutrale Rückmeldung beim Molekül');
+
   ok(errors.length === 0, 'keine JS-Fehler' + (errors.length ? ': ' + errors.join(' | ') : ''));
   await browser.close();
   console.log(fails ? fails + ' Fehler' : 'Alle UI-Tests bestanden');
